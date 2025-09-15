@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardio at CrossFit Pulse</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #ff4d4d;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4d4d;
+        }
+
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/images/w2.jpg'); /* Fallback: https://images.unsplash.com/photo-1517964603305-11c0f6f86a7d */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            background-color: #ff4d4d;
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #e60000;
+        }
+
+        .methods {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 20px;
+        }
+
+        .methods h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1a1a1a;
+        }
+
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .method-card {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .method-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .method-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .method-card-content {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .method-card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .method-card-content p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links a {
+                margin-left: 10px;
+                font-size: 0.9rem;
+            }
+
+            .method-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CrossFit Pulse</div>
+            <div class="nav-links">
+                <a href="/#home">Home</a>
+                <a href="/#activities">Activities</a>
+                <a href="/#about">About</a>
+                <a href="/#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Cardio Programs</h1>
+            <p>Boost your endurance with our high-intensity cardio workouts tailored for CrossFit athletes.</p>
+            <a href="#methods" class="cta-button">Explore Methods</a>
+        </div>
+    </section>
+
+    <section class="methods" id="methods">
+        <h2>Cardio Methods</h2>
+        <div class="method-grid">
+            <div class="method-card">
+                <img src="/images/r.webp" alt="Running"> <!-- Fallback: https://images.unsplash.com/photo-1517134191118-9d5952e4581e -->
+                <div class="method-card-content">
+                    <h3>Running</h3>
+                    <p>Improve speed and stamina with guided running sessions, including sprints and distance runs.</p>
+                    <a href="#" class="cta-button">Join Class</a>
+                </div>
+            </div>
+            <div class="method-card">
+                <img src="/images/r1.jpeg" alt="Rowing"> <!-- Fallback: https://images.unsplash.com/photo-1576383429404-29b3fabc3e6e -->
+                <div class="method-card-content">
+                    <h3>Rowing</h3>
+                    <p>Build full-body endurance with intense rowing workouts on state-of-the-art ergometers.</p>
+                    <a href="#" class="cta-button">Join Class</a>
+                </div>
+            </div>
+            <div class="method-card">
+                <img src="/images/c.jpeg" alt="Cycling"> <!-- Fallback: https://images.unsplash.com/photo-1607013407627-6ee814329547 -->
+                <div class="method-card-content">
+                    <h3>Cycling</h3>
+                    <p>Power through high-energy cycling classes to enhance cardiovascular fitness and leg strength.</p>
+                    <a href="#" class="cta-button">Join Class</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CrossFit Pulse. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links and CTA buttons
+        document.querySelectorAll('.nav-links a, .cta-button[href*="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    const targetElement = document.querySelector(targetId);
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                } else {
+                    window.location.href = targetId;
+                }
+            });
+        });
+
+        // Add animation to method cards on scroll
+        const methodCards = document.querySelectorAll('.method-card');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.2 });
+
+        methodCards.forEach(card => {
+            card.style.opacity = 0;
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

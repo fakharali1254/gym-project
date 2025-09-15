@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrossFit Pulse - Your Ultimate CrossFit Gym</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #ff4d4d;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4d4d;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48'); /* Fallback */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            background-color: #ff4d4d;
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #e60000;
+        }
+
+        .activities {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 20px;
+        }
+
+        .activities h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1a1a1a;
+        }
+
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .activity-card {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .activity-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .activity-card-content {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .activity-card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .activity-card-content p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .nav-links a {
+                margin-left: 10px;
+                font-size: 0.9rem;
+            }
+
+            .activity-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CrossFit Pulse</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#activities">Activities</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Power Up with CrossFit Pulse</h1>
+            <p>Join our high-intensity CrossFit community and transform your fitness journey.</p>
+            <a href="#activities" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <section class="activities" id="activities">
+        <h2>Our Core Activities</h2>
+        <div class="activity-grid">
+            <div class="activity-card">
+                <img src="/images/w1.jpg" alt="Weightlifting"> <!-- Fallback: https://images.unsplash.com/photo-1584865288642-42078afe6928 -->
+                <div class="activity-card-content">
+                    <h3>Weightlifting</h3>
+                    <p>Master Olympic lifts and build strength with our CrossFit-focused weightlifting programs.</p>
+                    <a href="/weightlifting" class="cta-button">Learn More</a>
+                </div>
+            </div>
+            <div class="activity-card">
+                <img src="/images/w2.jpg" alt="Cardio"> <!-- Fallback: https://images.unsplash.com/photo-1517964603305-11c0f6f86a7d -->
+                <div class="activity-card-content">
+                    <h3>Cardio</h3>
+                    <p>Push your limits with intense CrossFit cardio workouts, including rowing, running, and more.</p>
+                    <a href="/cardio" class="cta-button">Learn More</a>
+                </div>
+            </div>
+            <div class="activity-card">
+                <img src="/images/w3.jpg" alt="Yoga"> <!-- Fallback: https://images.unsplash.com/photo-1545205597-3d9d02c29597 -->
+                <div class="activity-card-content">
+                    <h3>Yoga</h3>
+                    <p>Enhance mobility and recovery with yoga sessions tailored for CrossFit athletes.</p>
+                    <a href="/yoga" class="cta-button">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CrossFit Pulse. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links and CTA buttons
+        document.querySelectorAll('.nav-links a, .cta-button[href*="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    const targetElement = document.querySelector(targetId);
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                } else {
+                    window.location.href = targetId;
+                }
+            });
+        });
+
+        // Add animation to activity cards on scroll
+        const activityCards = document.querySelectorAll('.activity-card');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.2 });
+
+        activityCards.forEach(card => {
+            card.style.opacity = 0;
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
