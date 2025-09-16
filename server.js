@@ -1,13 +1,12 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = 3000;
+const port = 3001;
 
 // Serve static files (images, etc.) from the 'public' directory
-app.use('/images', express.static(path.join(__dirname, 'public', 'images')));
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Serve HTML files
+// Routes for HTML pages
 app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'index.html'));
 });
@@ -22,6 +21,14 @@ app.get('/cardio', (req, res) => {
 
 app.get('/yoga', (req, res) => {
     res.sendFile(path.join(__dirname, 'yoga.html'));
+});
+
+app.get('/olympicweightlifters.html', (req, res) => {
+    res.sendFile(path.join(__dirname, 'olympicweightlifters.html'));
+});
+
+app.get('/olympicweightlifters', (req, res) => {
+    res.sendFile(path.join(__dirname, 'olympicweightlifters.html'));
 });
 
 // Start the server

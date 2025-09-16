@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Olympic Weightlifters 2025 - CrossFit Pulse</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #ff4d4d;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4d4d;
+        }
+
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/images/wl1.jpg'); /* Fallback: https://images.unsplash.com/photo-1596357395217-80de13130d95 */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .lifters-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 20px;
+        }
+
+        .lifters-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1a1a1a;
+        }
+
+        .lifter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .lifter-card {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .lifter-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .lifter-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .lifter-card-content {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .lifter-card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+        }
+
+        .lifter-card-content h4 {
+            font-size: 1.2rem;
+            color: #ff4d4d;
+            margin-bottom: 1rem;
+        }
+
+        .lifter-card-content p {
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .lifter-card-content ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            color: #666;
+            text-align: left;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            background-color: #ff4d4d;
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #e60000;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links a {
+                margin-left: 10px;
+                font-size: 0.9rem;
+            }
+
+            .lifter-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CrossFit Pulse</div>
+            <div class="nav-links">
+                <a href="/#home">Home</a>
+                <a href="/#activities">Activities</a>
+                <a href="/#about">About</a>
+                <a href="/#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Top Olympic Weightlifters of 2025</h1>
+            <p>Discover the elite athletes dominating the sport this year with world records and championships.</p>
+        </div>
+    </section>
+
+    <section class="lifters-section">
+        <h2>Elite Lifters Leading the Way</h2>
+        <div class="lifter-grid">
+            <div class="lifter-card">
+                <img src="/images/ol1.jpg" alt="Karlos Nasar"> <!-- Fallback: https://images.unsplash.com/photo-1596357395217-80de13130d95 -->
+                <div class="lifter-card-content">
+                    <h3>Karlos Nasar</h3>
+                    <h4>Bulgaria, –96 kg Category</h4>
+                    <p>Age: 20 | Height: 1.73 m | World Record Holder</p>
+                    <p>The young sensation who shattered records at the 2025 European Championships, making him a frontrunner for the World Championships.</p>
+                    <ul>
+                        <li><strong>Total Lift:</strong> 417 kg (World Record)</li>
+                        <li><strong>Snatch:</strong> 191 kg</li>
+                        <li><strong>Clean & Jerk:</strong> 226 kg</li>
+                        <li><strong>Achievements:</strong> 2025 European Champion, IWF World Ranking #1</li>
+                    </ul>
+                    <a href="/weightlifting" class="cta-button">Back to Weightlifting</a>
+                </div>
+            </div>
+            <div class="lifter-card">
+                <img src="/images/ol2.jpg" alt="Liu Huanhua"> <!-- Fallback: https://images.unsplash.com/photo-1517836357463-d25dfeac3438 -->
+                <div class="lifter-card-content">
+                    <h3>Liu Huanhua</h3>
+                    <h4>China, 102 kg Category</h4>
+                    <p>Age: 28 | Height: 1.85 m | Consistent Medal Contender</p>
+                    <p>A powerhouse from China, dominating national and international stages with explosive power in 2025 competitions.</p>
+                    <ul>
+                        <li><strong>Total Lift:</strong> 400 kg</li>
+                        <li><strong>Snatch:</strong> 180 kg</li>
+                        <li><strong>Clean & Jerk:</strong> 220 kg</li>
+                        <li><strong>Achievements:</strong> 2025 China Nationals Gold, Asian Championships Silver</li>
+                    </ul>
+                    <a href="/weightlifting" class="cta-button">Back to Weightlifting</a>
+                </div>
+            </div>
+            <div class="lifter-card">
+                <img src="/images/ol3.jpg" alt="Hamidreza Mohammaditanha"> <!-- Fallback: https://images.unsplash.com/photo-1584865288642-42078afe6928 -->
+                <div class="lifter-card-content">
+                    <h3>Hamidreza Mohammaditanha</h3>
+                    <h4>Iran, +109 kg Category</h4>
+                    <p>Age: 22 | Height: 1.90 m | Rising Youth Star</p>
+                    <p>Iran's promising talent, showcasing immense strength in youth and senior categories throughout 2025.</p>
+                    <ul>
+                        <li><strong>Total Lift:</strong> 394 kg</li>
+                        <li><strong>Snatch:</strong> 175 kg</li>
+                        <li><strong>Clean & Jerk:</strong> 219 kg</li>
+                        <li><strong>Achievements:</strong> 2025 World Youth Champion, IWF Junior Ranking #2</li>
+                    </ul>
+                    <a href="/weightlifting" class="cta-button">Back to Weightlifting</a>
+                </div>
+            </div>
+            <div class="lifter-card">
+                <img src="/images/ol4.jpg" alt="Grigor Kazaryan"> <!-- Fallback: https://images.unsplash.com/photo-1519326882-4f281665d22d -->
+                <div class="lifter-card-content">
+                    <h3>Grigor Kazaryan</h3>
+                    <h4>Armenia, 96 kg U17 Category</h4>
+                    <p>Age: 17 | Height: 1.78 m | Junior Phenom</p>
+                    <p>A teenage prodigy from Armenia, breaking records in youth divisions and eyeing senior transitions in 2025.</p>
+                    <ul>
+                        <li><strong>Total Lift:</strong> 330 kg</li>
+                        <li><strong>Snatch:</strong> 150 kg</li>
+                        <li><strong>Clean & Jerk:</strong> 180 kg</li>
+                        <li><strong>Achievements:</strong> 2025 World Youth U17 Gold, European Junior Silver</li>
+                    </ul>
+                    <a href="/weightlifting" class="cta-button">Back to Weightlifting</a>
+                </div>
+            </div>
+            <div class="lifter-card">
+                <img src="/images/ol5.jpg" alt="Ara Aghanyan"> <!-- Fallback: https://images.unsplash.com/photo-1517836357463-d25dfeac3438 -->
+                <div class="lifter-card-content">
+                    <h3>Ara Aghanyan</h3>
+                    <h4>Armenia, 89 kg Category</h4>
+                    <p>Age: 25 | Height: 1.80 m | Championship Leader</p>
+                    <p>Armenia's veteran, leading the IWF rankings and preparing for a dominant 2025 World Championships performance.</p>
+                    <ul>
+                        <li><strong>Total Lift:</strong> 390 kg</li>
+                        <li><strong>Snatch:</strong> 175 kg</li>
+                        <li><strong>Clean & Jerk:</strong> 215 kg</li>
+                        <li><strong>Achievements:</strong> 2025 IWF World Ranking #1, European Championships Gold</li>
+                    </ul>
+                    <a href="/weightlifting" class="cta-button">Back to Weightlifting</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CrossFit Pulse. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-links a, .cta-button[href*="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    const targetElement = document.querySelector(targetId);
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                } else {
+                    window.location.href = targetId;
+                }
+            });
+        });
+
+        // Add animation to lifter cards on scroll
+        const lifterCards = document.querySelectorAll('.lifter-card');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.2 });
+
+        lifterCards.forEach(card => {
+            card.style.opacity = 0;
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
